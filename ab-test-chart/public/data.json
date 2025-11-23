@@ -1,0 +1,541 @@
+[
+  { "date": "2025-01-01", "variation": "A", "visits": 1063, "conversions": 88 },
+  {
+    "date": "2025-01-01",
+    "variation": "B",
+    "visits": 1657,
+    "conversions": 195
+  },
+  {
+    "date": "2025-01-01",
+    "variation": "C",
+    "visits": 1604,
+    "conversions": 152
+  },
+
+  { "date": "2025-01-02", "variation": "A", "visits": 910, "conversions": 105 },
+  {
+    "date": "2025-01-02",
+    "variation": "B",
+    "visits": 1704,
+    "conversions": 198
+  },
+  {
+    "date": "2025-01-02",
+    "variation": "C",
+    "visits": 1474,
+    "conversions": 149
+  },
+
+  {
+    "date": "2025-01-03",
+    "variation": "A",
+    "visits": 1707,
+    "conversions": 188
+  },
+  {
+    "date": "2025-01-03",
+    "variation": "B",
+    "visits": 1383,
+    "conversions": 167
+  },
+  {
+    "date": "2025-01-03",
+    "variation": "C",
+    "visits": 1925,
+    "conversions": 189
+  },
+
+  {
+    "date": "2025-01-04",
+    "variation": "A",
+    "visits": 1461,
+    "conversions": 142
+  },
+  {
+    "date": "2025-01-04",
+    "variation": "B",
+    "visits": 1427,
+    "conversions": 165
+  },
+  {
+    "date": "2025-01-04",
+    "variation": "C",
+    "visits": 1254,
+    "conversions": 126
+  },
+
+  {
+    "date": "2025-01-05",
+    "variation": "A",
+    "visits": 1325,
+    "conversions": 164
+  },
+  {
+    "date": "2025-01-05",
+    "variation": "B",
+    "visits": 1193,
+    "conversions": 136
+  },
+  {
+    "date": "2025-01-05",
+    "variation": "C",
+    "visits": 1624,
+    "conversions": 152
+  },
+
+  {
+    "date": "2025-01-06",
+    "variation": "A",
+    "visits": 1600,
+    "conversions": 203
+  },
+  {
+    "date": "2025-01-06",
+    "variation": "B",
+    "visits": 1890,
+    "conversions": 230
+  },
+  {
+    "date": "2025-01-06",
+    "variation": "C",
+    "visits": 1763,
+    "conversions": 183
+  },
+
+  {
+    "date": "2025-01-07",
+    "variation": "A",
+    "visits": 1261,
+    "conversions": 138
+  },
+  {
+    "date": "2025-01-07",
+    "variation": "B",
+    "visits": 1524,
+    "conversions": 165
+  },
+  {
+    "date": "2025-01-07",
+    "variation": "C",
+    "visits": 1935,
+    "conversions": 191
+  },
+
+  {
+    "date": "2025-01-08",
+    "variation": "A",
+    "visits": 1391,
+    "conversions": 166
+  },
+  {
+    "date": "2025-01-08",
+    "variation": "B",
+    "visits": 1380,
+    "conversions": 149
+  },
+  {
+    "date": "2025-01-08",
+    "variation": "C",
+    "visits": 1550,
+    "conversions": 151
+  },
+
+  {
+    "date": "2025-01-09",
+    "variation": "A",
+    "visits": 1752,
+    "conversions": 203
+  },
+  {
+    "date": "2025-01-09",
+    "variation": "B",
+    "visits": 1950,
+    "conversions": 224
+  },
+  {
+    "date": "2025-01-09",
+    "variation": "C",
+    "visits": 1482,
+    "conversions": 146
+  },
+
+  {
+    "date": "2025-01-10",
+    "variation": "A",
+    "visits": 1881,
+    "conversions": 190
+  },
+  {
+    "date": "2025-01-10",
+    "variation": "B",
+    "visits": 1550,
+    "conversions": 170
+  },
+  {
+    "date": "2025-01-10",
+    "variation": "C",
+    "visits": 1777,
+    "conversions": 180
+  },
+
+  {
+    "date": "2025-01-11",
+    "variation": "A",
+    "visits": 1002,
+    "conversions": 103
+  },
+  {
+    "date": "2025-01-11",
+    "variation": "B",
+    "visits": 1166,
+    "conversions": 129
+  },
+  { "date": "2025-01-11", "variation": "C", "visits": 924, "conversions": 88 },
+
+  {
+    "date": "2025-01-12",
+    "variation": "A",
+    "visits": 1205,
+    "conversions": 139
+  },
+  {
+    "date": "2025-01-12",
+    "variation": "B",
+    "visits": 1433,
+    "conversions": 152
+  },
+  {
+    "date": "2025-01-12",
+    "variation": "C",
+    "visits": 1104,
+    "conversions": 111
+  },
+
+  {
+    "date": "2025-01-13",
+    "variation": "A",
+    "visits": 1733,
+    "conversions": 199
+  },
+  {
+    "date": "2025-01-13",
+    "variation": "B",
+    "visits": 1630,
+    "conversions": 190
+  },
+  {
+    "date": "2025-01-13",
+    "variation": "C",
+    "visits": 1489,
+    "conversions": 153
+  },
+
+  {
+    "date": "2025-01-14",
+    "variation": "A",
+    "visits": 1533,
+    "conversions": 182
+  },
+  {
+    "date": "2025-01-14",
+    "variation": "B",
+    "visits": 1444,
+    "conversions": 170
+  },
+  {
+    "date": "2025-01-14",
+    "variation": "C",
+    "visits": 1644,
+    "conversions": 161
+  },
+
+  {
+    "date": "2025-01-15",
+    "variation": "A",
+    "visits": 1912,
+    "conversions": 223
+  },
+  {
+    "date": "2025-01-15",
+    "variation": "B",
+    "visits": 1788,
+    "conversions": 210
+  },
+  {
+    "date": "2025-01-15",
+    "variation": "C",
+    "visits": 1602,
+    "conversions": 163
+  },
+
+  {
+    "date": "2025-01-16",
+    "variation": "A",
+    "visits": 1377,
+    "conversions": 142
+  },
+  {
+    "date": "2025-01-16",
+    "variation": "B",
+    "visits": 1510,
+    "conversions": 166
+  },
+  {
+    "date": "2025-01-16",
+    "variation": "C",
+    "visits": 1401,
+    "conversions": 137
+  },
+
+  {
+    "date": "2025-01-17",
+    "variation": "A",
+    "visits": 1299,
+    "conversions": 152
+  },
+  {
+    "date": "2025-01-17",
+    "variation": "B",
+    "visits": 1666,
+    "conversions": 182
+  },
+  {
+    "date": "2025-01-17",
+    "variation": "C",
+    "visits": 1577,
+    "conversions": 155
+  },
+
+  {
+    "date": "2025-01-18",
+    "variation": "A",
+    "visits": 1122,
+    "conversions": 119
+  },
+  {
+    "date": "2025-01-18",
+    "variation": "B",
+    "visits": 1033,
+    "conversions": 114
+  },
+  { "date": "2025-01-18", "variation": "C", "visits": 987, "conversions": 101 },
+
+  {
+    "date": "2025-01-19",
+    "variation": "A",
+    "visits": 1203,
+    "conversions": 134
+  },
+  {
+    "date": "2025-01-19",
+    "variation": "B",
+    "visits": 1311,
+    "conversions": 145
+  },
+  {
+    "date": "2025-01-19",
+    "variation": "C",
+    "visits": 1189,
+    "conversions": 117
+  },
+
+  {
+    "date": "2025-01-20",
+    "variation": "A",
+    "visits": 1755,
+    "conversions": 197
+  },
+  {
+    "date": "2025-01-20",
+    "variation": "B",
+    "visits": 1801,
+    "conversions": 210
+  },
+  {
+    "date": "2025-01-20",
+    "variation": "C",
+    "visits": 1662,
+    "conversions": 165
+  },
+
+  {
+    "date": "2025-01-21",
+    "variation": "A",
+    "visits": 1622,
+    "conversions": 173
+  },
+  {
+    "date": "2025-01-21",
+    "variation": "B",
+    "visits": 1588,
+    "conversions": 184
+  },
+  {
+    "date": "2025-01-21",
+    "variation": "C",
+    "visits": 1450,
+    "conversions": 142
+  },
+
+  {
+    "date": "2025-01-22",
+    "variation": "A",
+    "visits": 1499,
+    "conversions": 171
+  },
+  {
+    "date": "2025-01-22",
+    "variation": "B",
+    "visits": 1711,
+    "conversions": 192
+  },
+  {
+    "date": "2025-01-22",
+    "variation": "C",
+    "visits": 1590,
+    "conversions": 157
+  },
+
+  {
+    "date": "2025-01-23",
+    "variation": "A",
+    "visits": 1822,
+    "conversions": 204
+  },
+  {
+    "date": "2025-01-23",
+    "variation": "B",
+    "visits": 1902,
+    "conversions": 220
+  },
+  {
+    "date": "2025-01-23",
+    "variation": "C",
+    "visits": 1677,
+    "conversions": 170
+  },
+
+  {
+    "date": "2025-01-24",
+    "variation": "A",
+    "visits": 1405,
+    "conversions": 151
+  },
+  {
+    "date": "2025-01-24",
+    "variation": "B",
+    "visits": 1517,
+    "conversions": 169
+  },
+  {
+    "date": "2025-01-24",
+    "variation": "C",
+    "visits": 1322,
+    "conversions": 128
+  },
+
+  {
+    "date": "2025-01-25",
+    "variation": "A",
+    "visits": 1110,
+    "conversions": 115
+  },
+  {
+    "date": "2025-01-25",
+    "variation": "B",
+    "visits": 1203,
+    "conversions": 132
+  },
+  { "date": "2025-01-25", "variation": "C", "visits": 998, "conversions": 99 },
+
+  {
+    "date": "2025-01-26",
+    "variation": "A",
+    "visits": 1233,
+    "conversions": 138
+  },
+  {
+    "date": "2025-01-26",
+    "variation": "B",
+    "visits": 1370,
+    "conversions": 153
+  },
+  {
+    "date": "2025-01-26",
+    "variation": "C",
+    "visits": 1199,
+    "conversions": 119
+  },
+
+  {
+    "date": "2025-01-27",
+    "variation": "A",
+    "visits": 1788,
+    "conversions": 204
+  },
+  {
+    "date": "2025-01-27",
+    "variation": "B",
+    "visits": 1850,
+    "conversions": 214
+  },
+  {
+    "date": "2025-01-27",
+    "variation": "C",
+    "visits": 1690,
+    "conversions": 169
+  },
+
+  {
+    "date": "2025-01-28",
+    "variation": "A",
+    "visits": 1677,
+    "conversions": 185
+  },
+  {
+    "date": "2025-01-28",
+    "variation": "B",
+    "visits": 1599,
+    "conversions": 178
+  },
+  {
+    "date": "2025-01-28",
+    "variation": "C",
+    "visits": 1503,
+    "conversions": 148
+  },
+
+  {
+    "date": "2025-01-29",
+    "variation": "A",
+    "visits": 1520,
+    "conversions": 163
+  },
+  {
+    "date": "2025-01-29",
+    "variation": "B",
+    "visits": 1688,
+    "conversions": 185
+  },
+  {
+    "date": "2025-01-29",
+    "variation": "C",
+    "visits": 1433,
+    "conversions": 140
+  },
+
+  {
+    "date": "2025-01-30",
+    "variation": "A",
+    "visits": 1605,
+    "conversions": 176
+  },
+  {
+    "date": "2025-01-30",
+    "variation": "B",
+    "visits": 1722,
+    "conversions": 193
+  },
+  { "date": "2025-01-30", "variation": "C", "visits": 1550, "conversions": 153 }
+]

@@ -1,0 +1,35 @@
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.button {
+  border: 1px solid #ccc;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #f7f7f7;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.buttonActive {
+  border-color: #0077ff;
+  background: #e0f0ff;
+}
+
+.checkboxLabel {
+  font-size: 14px;
+}

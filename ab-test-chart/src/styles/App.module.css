@@ -1,0 +1,48 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.header {
+  padding: 16px 24px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.main {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer {
+  padding: 8px 16px;
+  font-size: 12px;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (min-width: 671px) and (max-width: 1300px) {
+  .main {
+    padding: 16px 32px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+}
